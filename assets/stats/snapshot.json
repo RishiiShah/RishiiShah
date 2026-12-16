@@ -351,8 +351,8 @@
     "2026-12-11": 35,
     "2026-12-12": 9,
     "2026-12-13": 0,
-    "2026-12-14": 15,
-    "2026-12-15": 0
+    "2026-12-14": 22,
+    "2026-12-15": 38
   },
   "repositories": [
     {
@@ -409,7 +409,7 @@
       "name": "CseGraph",
       "primary_language": "Python",
       "language_bytes": {
-        "Python": 1625818,
+        "Python": 1526932,
         "Rust": 331987,
         "JavaScript": 30618,
         "Java": 17588,
@@ -431,8 +431,8 @@
       "name": "DevCode",
       "primary_language": "Rust",
       "language_bytes": {
-        "Rust": 1580715,
-        "Shell": 1751,
+        "Rust": 1914465,
+        "Shell": 5063,
         "Ruby": 769
       }
     },
@@ -493,9 +493,9 @@
       "name": "Portfolio",
       "primary_language": "TypeScript",
       "language_bytes": {
-        "TypeScript": 142434,
-        "JavaScript": 7451,
-        "CSS": 5031
+        "TypeScript": 121544,
+        "CSS": 27240,
+        "JavaScript": 8873
       }
     },
     {
@@ -541,9 +541,9 @@
     }
   ],
   "metrics": {
-    "commits": 1072,
-    "prs": 133,
-    "merged_prs": 114
+    "commits": 1106,
+    "prs": 137,
+    "merged_prs": 118
   },
   "metrics_scope": "Public indexed commits by committer date; PRs created in the period, with merged PRs a subset of those PRs."
 }
